@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMA 7 MEDAN</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #4e342e, #6d4c41, #8d6e63);
+      min-height: 100vh;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .first-login-screen {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .first-login-box {
+      width: 420px;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(15px);
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+
+    .first-login-box h1 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .first-login-box p {
+      margin-bottom: 25px;
+      line-height: 1.7;
+      color: #efebe9;
+    }
+
+    .first-login-box .input-group {
+      text-align: left;
+    }
+
+    .first-login-box .login-btn {
+      margin-top: 10px;
+    }
+
+    body {
+      background: linear-gradient(135deg, #4e342e, #6d4c41, #8d6e63);
+      min-height: 100vh;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d6ecff;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 70px 60px;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text h2 {
+      font-size: 52px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      color: #efebe9;
+    }
+
+    .hero-image {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .login-box {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(15px);
+      width: 420px;
+      border-radius: 25px;
+      padding: 40px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 32px;
+    }
+
+    .tabs {
+      display: flex;
+      margin-bottom: 25px;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .tab-btn {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      cursor: pointer;
+      background: rgba(255,255,255,0.2);
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .tab-btn.active {
+      background: white;
+      color: #5d4037;
+      font-weight: bold;
+    }
+
+    .input-group {
+      margin-bottom: 18px;
+    }
+
+    .input-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .input-group input,
+    .input-group select {
+      width: 100%;
+      padding: 14px;
+      border-radius: 12px;
+      border: none;
+      outline: none;
+      font-size: 15px;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 14px;
+      background: white;
+      color: #5d4037;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-btn:hover {
+      background: #d7ccc8;
+      transform: scale(1.02);
+    }
+
+    .info-section {
+      padding: 60px;
+      background: rgba(255,255,255,0.08);
+      margin-top: 50px;
+    }
+
+    .info-section h2 {
+      text-align: center;
+      margin-bottom: 35px;
+      font-size: 38px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 25px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      background: rgba(255,255,255,0.22);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #ffffff;
+    }
+
+    .subjects {
+      padding: 60px;
+    }
+
+    .subjects h2 {
+      text-align: center;
+      margin-bottom: 35px;
+      font-size: 38px;
+    }
+
+    .subject-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .subject-item {
+      background: rgba(255,255,255,0.14);
+      border-radius: 18px;
+      padding: 20px;
+      text-align: center;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .subject-item:hover {
+      transform: scale(1.05);
+      background: rgba(255,255,255,0.24);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(0,0,0,0.2);
+      margin-top: 40px;
+    }
+
+    .dashboard {
+      display: none;
+      padding: 60px;
+    }
+
+    .dashboard h2 {
+      margin-bottom: 20px;
+      font-size: 40px;
+    }
+
+    .dashboard-box {
+      background: rgba(255,255,255,0.15);
+      padding: 30px;
+      border-radius: 20px;
+      margin-top: 20px;
+    }
+
+    @media(max-width: 768px) {
+      .hero {
+        padding: 40px 20px;
+      }
+
+      header {
+        padding: 20px;
+      }
+
+      .hero-text h2 {
+        font-size: 38px;
+      }
+
+      .info-section,
+      .subjects,
+      .dashboard {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SMA 7 MEDAN</h1>
+    <nav>
+      <a href="#tentang">Tentang</a>
+      <a href="#pelajaran">Pelajaran</a>
+      <a href="#tentang">Informasi</a>
+    </nav>
+  </header>
+
+  <div class="first-login-screen" id="firstScreen">
+    <div class="first-login-box">
+      <h1>SMA 7 MEDAN</h1>
+      <p>
+        Selamat datang di website resmi sekolah modern dan inspiratif.
+        Silakan login terlebih dahulu untuk masuk ke halaman utama website sekolah.
+      </p>
+
+      <div class="input-group">
+        <label>Username</label>
+        <input type="text" id="firstUsername" placeholder="Masukkan username">
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="firstPassword" placeholder="Masukkan password">
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="setRole('User', this)">User</button>
+        <button class="tab-btn" onclick="setRole('Admin', this)">Admin</button>
+      </div>
+
+      <button class="login-btn" onclick="enterWebsite()">Login</button>
+    </div>
+  </div>
+
+  <div id="mainWebsite" style="display:none;">
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Sekolah Modern dan Inspiratif</h2>
+      <p>
+        SMA 7 MEDAN adalah sekolah menengah atas modern yang memiliki kualitas pendidikan unggul,
+        lingkungan belajar nyaman, dan fasilitas lengkap untuk mendukung perkembangan akademik
+        maupun non akademik siswa. Sekolah ini dikenal sebagai salah satu sekolah terbaik yang
+        mampu mencetak siswa berprestasi, disiplin, kreatif, dan berkarakter.
+      </p>
+
+      <p>
+        Dengan tenaga pengajar profesional dan berpengalaman, SMA 7 MEDAN terus menghadirkan
+        metode pembelajaran modern berbasis teknologi digital. Sekolah ini juga memiliki berbagai
+        program unggulan seperti kelas teknologi, robotik, desain grafis, olahraga, seni budaya,
+        dan kegiatan organisasi yang aktif untuk meningkatkan kemampuan siswa.
+      </p>
+
+      <p>
+        Selain fokus pada pendidikan akademik, SMA 7 MEDAN juga mengutamakan pembentukan karakter,
+        kedisiplinan, tanggung jawab, dan kepemimpinan siswa. Lingkungan sekolah yang bersih,
+        aman, dan nyaman menjadikan proses belajar lebih menyenangkan serta mendukung siswa
+        untuk mencapai cita-cita mereka.
+      </p>
+
+      <p>
+        Sekolah ini dilengkapi dengan ruang kelas modern, laboratorium komputer, laboratorium IPA,
+        perpustakaan digital, aula besar, kantin sehat, lapangan olahraga lengkap, dan akses internet
+        cepat untuk menunjang proses belajar mengajar yang lebih efektif dan inovatif.
+      </p>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=1200&auto=format&fit=crop" alt="Sekolah" />
+    </div>
+  </section>
+
+  
+
+  
+
+  <section class="info-section" id="tentang">
+    <h2>Data Sekolah</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>🏫 Fasilitas Lengkap</h3>
+        <p>Laboratorium komputer modern, ruang multimedia, perpustakaan digital, aula besar, masjid sekolah, UKS, lapangan futsal, basket, voli, dan WiFi cepat di seluruh area sekolah.</p>
+      </div>
+
+      <div class="card">
+        <h3>👨‍🏫 Guru Profesional</h3>
+        <p>Didukung tenaga pengajar terbaik dan berpengalaman yang aktif membimbing siswa dalam bidang akademik, karakter, teknologi, dan kreativitas.</p>
+      </div>
+
+      <div class="card">
+        <h3>🏆 Prestasi Sekolah</h3>
+        <p>SMA 7 MEDAN memiliki banyak prestasi dalam olimpiade sains, kompetisi olahraga, lomba teknologi, debat bahasa Inggris, seni budaya, dan kegiatan nasional lainnya.</p>
+      </div>
+
+      <div class="card">
+        <h3>🎓 Program Unggulan</h3>
+        <p>Kelas bilingual, coding, robotik, desain grafis, multimedia, kewirausahaan, dan pembelajaran berbasis digital modern.</p>
+      </div>
+
+      <div class="card">
+        <h3>📚 Perpustakaan Digital</h3>
+        <p>Perpustakaan modern dengan ribuan koleksi buku digital dan akses pembelajaran online untuk meningkatkan literasi siswa.</p>
+      </div>
+
+      <div class="card">
+        <h3>💻 Laboratorium Teknologi</h3>
+        <p>Laboratorium komputer lengkap dengan perangkat modern untuk mendukung pembelajaran teknologi dan informatika.</p>
+      </div>
+
+      <div class="card">
+        <h3>⚽ Ekstrakurikuler</h3>
+        <p>Tersedia berbagai kegiatan ekstrakurikuler seperti futsal, basket, paskibra, PMR, pramuka, tari tradisional, musik, dan coding club.</p>
+      </div>
+
+      <div class="card">
+        <h3>🌟 Lingkungan Nyaman</h3>
+        <p>Lingkungan sekolah yang hijau, bersih, aman, dan nyaman sehingga menciptakan suasana belajar yang menyenangkan.</p>
+      </div>
+      <div class="card">
+        <h3>🏫 Fasilitas Lengkap</h3>
+        <p>Laboratorium komputer, ruang multimedia, perpustakaan digital, aula modern, lapangan olahraga, dan WiFi cepat.</p>
+      </div>
+
+      <div class="card">
+        <h3>👨‍🏫 Guru Profesional</h3>
+        <p>Didukung tenaga pendidik terbaik dan berpengalaman dalam bidang akademik maupun karakter siswa.</p>
+      </div>
+
+      <div class="card">
+        <h3>🏆 Prestasi Sekolah</h3>
+        <p>Juara olimpiade nasional, kompetisi teknologi, seni budaya, dan olahraga tingkat provinsi dan nasional.</p>
+      </div>
+
+      <div class="card">
+        <h3>🎓 Program Unggulan</h3>
+        <p>Kelas bilingual, coding, robotik, desain grafis, kewirausahaan, dan pengembangan soft skill.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="subjects" id="pelajaran">
+    <h2>Mata Pelajaran</h2>
+
+    <div class="subject-list">
+      <div class="subject-item">Matematika</div>
+      <div class="subject-item">Bahasa Indonesia</div>
+      <div class="subject-item">Bahasa Inggris</div>
+      <div class="subject-item">Fisika</div>
+      <div class="subject-item">Kimia</div>
+      <div class="subject-item">Biologi</div>
+      <div class="subject-item">Sejarah</div>
+      <div class="subject-item">Geografi</div>
+      <div class="subject-item">Ekonomi</div>
+      <div class="subject-item">Sosiologi</div>
+      <div class="subject-item">Informatika</div>
+      <div class="subject-item">Seni Budaya</div>
+      <div class="subject-item">PJOK</div>
+      <div class="subject-item">Pendidikan Agama</div>
+      <div class="subject-item">PPKN</div>
+      <div class="subject-item">Desain Grafis</div>
+      <div class="subject-item">Robotik</div>
+      <div class="subject-item">Kewirausahaan</div>
+    </div>
+  </section>
+
+  <section class="dashboard" id="dashboard">
+    <h2 id="welcome"></h2>
+
+    <div class="dashboard-box">
+      <p>
+        Selamat datang di sistem sekolah SMA 7 MEDAN.
+        Anda berhasil login dan dapat mengakses informasi sekolah,
+        data siswa, jadwal pelajaran, dan berbagai fitur lainnya.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 SMA 7 MEDAN |
+  </footer>
+
+  <script>
+    let role = 'User';
+
+    function setRole(selectedRole, element) {
+      role = selectedRole;
+
+      const buttons = document.querySelectorAll('.tab-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+
+      element.classList.add('active');
+    }
+
+    function login() {
+      const username = document.getElementById('username').value;
+      const kelas = document.getElementById('kelas').value;
+
+      if(username === '' || kelas === '') {
+        alert('Mohon isi semua data terlebih dahulu!');
+        return;
+      }
+
+      document.getElementById('dashboard').style.display = 'block';
+
+      document.getElementById('welcome').innerHTML =
+        `Selamat Datang ${role} - ${username}`;
+
+      alert(`Login berhasil sebagai ${role}`);
+
+      window.scrollTo({
+        top: document.getElementById('dashboard').offsetTop,
+        behavior: 'smooth'
+      });
+    }
+  </script>
+
+  </div>
+
+  <script>
+    function enterWebsite() {
+      const user = document.getElementById('firstUsername').value;
+      const pass = document.getElementById('firstPassword').value;
+
+      if(user === '' || pass === '') {
+        alert('Username dan Password wajib diisi!');
+        return;
+      }
+
+      document.getElementById('firstScreen').style.display = 'none';
+      document.getElementById('mainWebsite').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
